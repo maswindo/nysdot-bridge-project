@@ -1,0 +1,5 @@
+data/raw/*.csv
+*.db
+*.sqlite
+.ipynb_checkpoints/
+~$*.xlsx
