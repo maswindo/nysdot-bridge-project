@@ -3,3 +3,4 @@ data/raw/*.csv
 *.sqlite
 .ipynb_checkpoints/
 ~$*.xlsx
+*.hyper

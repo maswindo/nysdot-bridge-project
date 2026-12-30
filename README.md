@@ -1,5 +1,7 @@
 # NYSDOT Bridge Conditions & Traffic Exposure Analysis
 
+**[Live Tableau Dashboard](<https://public.tableau.com/views/NYSDOTBridgeRiskTrafficExposure/NYSDOTBridgeConditionsTrafficExposureOct2026AADT20102019?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>)** • **[1-Page Executive Brief (PDF)](docs/executive_brief.pdf)** • **[Excel Risk Scorecard (.xlsx)](excel/nysdot_risk_summary.xlsx)**
+
 An end-to-end **SQL, Python, Excel, and Tableau** portfolio project analyzing New York State bridge conditions alongside historical traffic exposure using public datasets from [Open Data NY](https://data.ny.gov/).
 
 > **Goal:** Identify where structurally poor bridges intersect with high daily traffic exposure—helping prioritize inspections, capital maintenance, and local-bridge outreach.
