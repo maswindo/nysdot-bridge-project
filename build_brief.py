@@ -8,8 +8,8 @@ from reportlab.platypus import (
 )
 
 # --- Customize these 3 lines with your details ---
-AUTHOR_NAME = "Your Name"
-GITHUB_URL = "github.com/your-username/nysdot-bridge-project"
+AUTHOR_NAME = "Mason Hotaling"
+GITHUB_URL = "github.com/maswindo/nysdot-bridge-project"
 MEMO_DATE = "December 30, 2026"
 # -------------------------------------------------
 
